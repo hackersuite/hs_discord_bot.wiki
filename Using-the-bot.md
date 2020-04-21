@@ -25,3 +25,29 @@
 
   ![twitter-approved](https://i.imgur.com/I3Phvr0.png?1)
   ![twitter-denied](https://i.imgur.com/OlHbkP9.png?1)
+
+### Mentoring
+
+The following are available for volunteers and organisers to mentor:
+
+> - **JavaScript** - `javascript`
+>- **Python** - `python`
+> - **Java** - `java`
+> - **HTML/CSS** - `html+css`
+> - **C** - `c`
+> - **C#** - `c#`
+> - **C++** - `c++`
+> - **Swift** - `swift`
+> - **Go** - `go`
+> - **Kotlin** - `kotlin`
+> - **Rust** - `rust`
+> - **Scala** - `scala`
+> - **Ruby** - `ruby`
+
+
+- Run the mentor command with the list of things you want to mentor, e.g. `!mentor java python`.
+- Participants can get help by mentioning the role in their message, e.g. `@Rust`, if they want to ping all the mentors who have marked themselves as knowing Rust. They need to do this in the `#get-help` channel otherwise it won't work (this is to reduce spam)
+
+![mentor](https://i.imgur.com/PZ4O6Uf.png?1)
+
+![mentor-ping](https://i.imgur.com/DZLvZO8.png?1)
