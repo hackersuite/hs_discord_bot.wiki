@@ -13,6 +13,7 @@
 ### Muting/unmuting users + profanity
 
 - If people use profanity in their messages, the messages are automatically deleted and the content is crossposted to the private `#moderation` channel for volunteers and organisers to review. If you deem that the sent message warrants the user being muted, you can mute them with the command below. If they use profanity in 3 separate messages in the public channels, they'll automatically be muted.
+- Muted users cannot talk in public channels, but they can still speak in their team channel if they have one.
 - Mention them in the `!mute` or `!unmute` command, e.g. `!mute @TestAccount`. If you are unable to mention them, then their Discord user ID will work too - e.g. `!mute 693911982923055106`
 
   ![mute-and-unmute](https://i.imgur.com/6kUOPTF.png?1)
