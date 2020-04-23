@@ -50,7 +50,7 @@ The following are available for volunteers and organisers to mentor:
 > - **Android** - `android`
 
 - Run the mentor command with the list of things you want to mentor, e.g. `!mentor java python`.
-- Participants can get help by mentioning the role in their message, e.g. `@Rust`, if they want to ping all the mentors who have marked themselves as knowing Rust. They need to do this in the `#get-help` channel otherwise it won't work (this is to reduce spam)
+- Participants can get help by mentioning the role in their message, e.g. `@Rust`, if they want to ping all the mentors who have marked themselves as knowing Rust. They **should** do this in the `#get-help` channel. It's not possible to stop them from doing it in other channels unfortunately, but as much as possible it should be kept to the right channel.
 
 ![mentor](https://i.imgur.com/PZ4O6Uf.png?1)
 
