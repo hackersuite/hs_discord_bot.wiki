@@ -57,7 +57,7 @@ The following are available for volunteers and organisers to mentor:
 ![mentor-ping](https://i.imgur.com/DZLvZO8.png?1)
 
 ### Identifying users
-- If you are running an event outside of the Discord server and want to make sure that the people attending are actually taking part in the Hackathon, you can ask them to run the `!id` command and then send you the ID they receive back.
+- If you are running an event outside of the Discord server and want to make sure that the people attending are actually taking part in the Hackathon, you can ask them to run the `!id` command and then send you the ID they receive back. You can then validate this information with `!whois <ID>`
 - They can also provide you with their Discord tag, e.g. `User#1234` (they can find this in the bottom left of the Discord screen, where you set your status).
 - Run either `!id`, or if you want to get the ID of another user, `!id @user`
 
