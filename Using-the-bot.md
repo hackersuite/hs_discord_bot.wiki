@@ -55,3 +55,18 @@ The following are available for volunteers and organisers to mentor:
 ![mentor](https://i.imgur.com/PZ4O6Uf.png?1)
 
 ![mentor-ping](https://i.imgur.com/DZLvZO8.png?1)
+
+### Identifying users
+
+- This allows you to retrieve details about a user on the server, such as their name, auth ID and team information.
+- This is intended to be used for when users are behaving particularly inappropriately, and you may need to identify them on the hs_auth platform to take further action (for organisers)
+- This command only runs in a private channel (e.g. DM to the bot itself, or in a staff/team channel). It will not run in the public Hackathon channels.
+- `!whois <@user>` or `!whois userid`
+
+  ![whois](https://i.imgur.com/wipKX7o.png?1)
+
+> You might struggle to mention the user since you will likely be running the command in a channel they aren't part of.
+>
+> Open Discord, go to **Settings**, **Appearance** and then scroll to the bottom and enable **Developer mode**. Now, if you right-click on a user's profile, you should see an option called **Copy ID**. The copied ID can be used in place of the mention in the message; this works for any of the commands above.
+>
+> e.g., `!whois @TestAccount` would be equivalent to `!whois 703301924107190311`
