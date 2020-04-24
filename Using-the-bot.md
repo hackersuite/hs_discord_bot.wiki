@@ -10,6 +10,8 @@
 
 - The following commands should work in any of the channels of the Hackathon server.
 
+- **Please don't create instant invites!** If someone needs to join the server, they should do it through the Hub.
+
 ### Muting/unmuting users + profanity
 
 - If people use profanity in their messages, the messages are automatically deleted and the content is crossposted to the private `#moderation` channel for volunteers and organisers to review. If you deem that the sent message warrants the user being muted, you can mute them with the command below. If they use profanity in 3 separate messages in the public channels, they'll automatically be muted.
