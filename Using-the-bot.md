@@ -57,11 +57,18 @@ The following are available for volunteers and organisers to mentor:
 ![mentor-ping](https://i.imgur.com/DZLvZO8.png?1)
 
 ### Identifying users
+- If you are running an event outside of the Discord server and want to make sure that the people attending are actually taking part in the Hackathon, you can ask them to run the `!id` command and then send you the ID they receive back.
+- They can also provide you with their Discord tag, e.g. `User#1234` (they can find this in the bottom left of the Discord screen, where you set your status).
+- Run either `!id`, or if you want to get the ID of another user, `!id @user`
+
+  ![idcmd](https://i.imgur.com/u2dDjm9.png?1)
+
+### Validating the identity of users
 
 - This allows you to retrieve details about a user on the server, such as their name, auth ID and team information.
-- This is intended to be used for when users are behaving particularly inappropriately, and you may need to identify them on the hs_auth platform to take further action (for organisers)
+- This is intended for validating users are actually taking part in the Hackathon, and to find out more account info when users are behaving particularly inappropriately to take further action (for organisers)
 - This command only runs in a private channel (e.g. DM to the bot itself, or in a staff/team channel). It will not run in the public Hackathon channels.
-- `!whois <@user>` or `!whois userid`
+- `!whois <@user>` or `!whois userid` or `!whois User#1234`
 
   ![whois](https://i.imgur.com/wipKX7o.png?1)
 
