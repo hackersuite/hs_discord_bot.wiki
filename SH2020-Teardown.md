@@ -1,1 +1,3 @@
 - A `publish` command might be nice for organisers to send messages to all team channels
+- Statistics seemed to go ok :)
+- 
