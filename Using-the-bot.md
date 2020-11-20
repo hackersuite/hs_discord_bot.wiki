@@ -4,7 +4,7 @@
 
 ### Getting started
 
-- Make sure you've joined the Discord server through the [link on the Hub](https://hub.studenthack2020.com). Once you've joined, find yourself in the member list or send a message, right-click your profile and make sure you have the appropriate `Organiser` or `Volunteer` role, otherwise you won't be able to run the commands below.
+- Make sure you've joined the Discord server through the [link on the Hub](https://hub.greatunihack.com). Once you've joined, find yourself in the member list or send a message, right-click your profile and make sure you have the appropriate `Organiser` or `Volunteer` role, otherwise you won't be able to run the commands below.
 
 - You should right-click each teams category (e.g. `Teams 1 - 25`) in the channels list, make sure _Collapse Category_ is checked and then also click _Mark as Read_. Anytime there's new activity in one of the team channels, the team channel will appear in the list. This makes the teams channel space a lot less cluttered.
 
