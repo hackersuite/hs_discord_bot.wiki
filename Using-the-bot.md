@@ -22,8 +22,8 @@
 
 ### Tweets
 
-- Tweets made from public accounts including the hashtag `#studenthack2020` will be picked up and sent to the `#twitter-staging` channel for volunteers/organisers to review.
-- Tweets containing a single image will have the StudentHack 2020 logo added to the image - tweets with multiple images are unaffected
+- Tweets made from public accounts including the hashtags `#greatunihack`, `#guh`, `#greatunihack2020` or `#guh2020` will be picked up and sent to the `#twitter-staging` channel for volunteers/organisers to review.
+- Tweets containing a single image will have the GreatUniHack logo added to the image - tweets with multiple images are unaffected
 - To approve a tweet, react to the tweet in `#twitter-staging` under the staff category with a :+1:; it will then be posted into the public twitter channel. Alternatively, if a tweet should be rejected, react with :-1:
 
   ![twitter-approved](https://i.imgur.com/I3Phvr0.png?1)
